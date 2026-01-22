@@ -1,0 +1,61 @@
+.app {
+  max-width: 900px;
+  width: 90%;
+  margin: 20px auto;
+  padding: 30px;
+  background-color: rgba(255, 255, 255, 0.95);
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.app-title {
+  color: #333;
+  margin-bottom: 30px;
+  font-size: 2.8rem;
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.components-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.component-card {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  flex: 1;
+  min-width: 300px;
+  max-width: 400px;
+  transition: transform 0.3s ease;
+}
+
+.component-card:hover {
+  transform: translateY(-10px);
+}
+
+.component-card h3 {
+  color: #667eea;
+  margin-bottom: 15px;
+  font-size: 1.5rem;
+}
+
+.app-description {
+  color: #666;
+  line-height: 1.6;
+  font-size: 1.1rem;
+  max-width: 700px;
+  margin: 0 auto 20px;
+  padding: 15px;
+  background-color: #f8f9ff;
+  border-radius: 10px;
+  border-left: 4px solid #667eea;
+}
